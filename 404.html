@@ -13,7 +13,7 @@
   /* Facebook and some phones turn the link into small letters (/decants). GitHub needs /Decants and /Attar.
      This page sends the visitor to the right address and keeps ?fbclid=… so Facebook ads still count. */
   (function () {
-    var p = location.pathname, target = '/Decants/';
+    var p = location.pathname, target = '/';
     var m = p.match(/^\/(decants|attar)(\/.*)?$/i);
     if (m) target = (m[1].toLowerCase() === 'attar' ? '/Attar' : '/Decants') + (m[2] || '/');
     location.replace(target + location.search + location.hash);
